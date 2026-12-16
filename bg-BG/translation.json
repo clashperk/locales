@@ -1568,10 +1568,10 @@
       }
     },
     "bot_personalizer": {
-      "description": "Променете аватара и псевдонима на ClashPerk във вашия сървър.",
+      "description": "Change ClashPerk's avatar and nickname in your server.",
       "options": {
         "opt_out": {
-          "description": "Премахнете персонализирания аватар и псевдоним или изтрийте своя персонализиран бот."
+          "description": "Remove the custom avatar and nickname, or delete your custom bot."
         }
       }
     }
