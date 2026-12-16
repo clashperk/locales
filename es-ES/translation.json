@@ -1568,10 +1568,10 @@
       }
     },
     "bot_personalizer": {
-      "description": "¡Construye tu propio bot de Discord!",
+      "description": "Cambia el avatar y el apodo de ClashPerk en tu servidor.",
       "options": {
         "opt_out": {
-          "description": "Darse de baja del bot personalizado y eliminar los servicios relacionados."
+          "description": "Quita el avatar y el apodo personalizados, o elimina tu bot personalizado."
         }
       }
     }
