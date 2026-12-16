@@ -733,6 +733,23 @@
         "no_tag": "Je moet een spelerstag opgeven om een markering te verwijderen.",
         "success": "De markering met de tag {{tag}} is succesvol verwijderd."
       },
+      "edit": {
+        "description": "Change a flag's reason, points or expiry.",
+        "options": {
+          "flag_ref": {
+            "description": "The flag ID, as /flag list shows it."
+          },
+          "reason": {
+            "description": "New reason for the flag."
+          },
+          "flag_impact": {
+            "description": "New number of points this flag counts as."
+          },
+          "flag_expiry_days": {
+            "description": "Days from now until it expires, 0 for never."
+          }
+        }
+      },
       "list": {
         "description": "Maak een lijst van alle speler markeringen.",
         "options": {
