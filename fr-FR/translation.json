@@ -1568,10 +1568,10 @@
       }
     },
     "bot_personalizer": {
-      "description": "Change l'avatar et le pseudo de ClashPerk sur ton serveur.",
+      "description": "Change ClashPerk's avatar and nickname in your server.",
       "options": {
         "opt_out": {
-          "description": "Retire l'avatar et le pseudo personnalisés, ou supprime ton bot personnalisé."
+          "description": "Remove the custom avatar and nickname, or delete your custom bot."
         }
       }
     }
