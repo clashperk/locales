@@ -1518,7 +1518,7 @@
       }
     },
     "invite": {
-      "description": "Bot daveti ve Destek sunucusu için linkler alın."
+      "description": "Get the bot invite and Support Discord link."
     },
     "redeem": {
       "description": "Patreon aboneliğini kullanın veya yönetin. (bize destek olmak isterseniz)",
