@@ -733,6 +733,23 @@
         "no_tag": "Debes proporcionar una etiqueta de jugador para poder remover una Marca.",
         "success": "Se ha removido exitosamente la Marca con la etiqueta {{tag}}."
       },
+      "edit": {
+        "description": "Cambiar una razón de aviso, puntos o tiempo de expiración.",
+        "options": {
+          "flag_ref": {
+            "description": "ID del aviso, como se muestra en /flag list."
+          },
+          "reason": {
+            "description": "Nueva razón para el aviso."
+          },
+          "flag_impact": {
+            "description": "Nueva cantidad de puntos que otorga este aviso."
+          },
+          "flag_expiry_days": {
+            "description": "Días desde ahora hasta que expire, 0 para nunca."
+          }
+        }
+      },
       "list": {
         "description": "Lista de todas las Marcas de jugadores.",
         "options": {
@@ -1501,7 +1518,7 @@
       }
     },
     "invite": {
-      "description": "Obtén el link de invitación del bot y también el del servidor de soporte. (Servidor en Ingles)"
+      "description": "Get the bot invite and Support Discord link."
     },
     "redeem": {
       "description": "Canjea o administra una suscripción a nuestro Patreon. (Si quieres apoyarnos)",
@@ -1568,10 +1585,10 @@
       }
     },
     "bot_personalizer": {
-      "description": "Cambia el avatar y el apodo de ClashPerk en tu servidor.",
+      "description": "Change ClashPerk's avatar, nickname, banner and bio in your server.",
       "options": {
         "opt_out": {
-          "description": "Quita el avatar y el apodo personalizados, o elimina tu bot personalizado."
+          "description": "Remove the custom profile, or delete your custom bot."
         }
       }
     }
