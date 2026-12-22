@@ -1518,7 +1518,7 @@
       }
     },
     "invite": {
-      "description": "Obtén el link de invitación del bot y también el del servidor de soporte. (Servidor en Ingles)"
+      "description": "Get the bot invite and Support Discord link."
     },
     "redeem": {
       "description": "Canjea o administra una suscripción a nuestro Patreon. (Si quieres apoyarnos)",
