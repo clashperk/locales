@@ -1518,7 +1518,7 @@
       }
     },
     "invite": {
-      "description": "Вземете поканата за бот и връзката към сървъра за поддръжка."
+      "description": "Get the bot invite and Support Discord link."
     },
     "redeem": {
       "description": "Осребрете или управлявайте абонамент за Patreon. (ако искате да ни подкрепите)",
