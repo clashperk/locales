@@ -1518,7 +1518,7 @@
       }
     },
     "invite": {
-      "description": "Elküldi a bot meghívó linkjét és a Support szerver meghívóját."
+      "description": "Get the bot invite and Support Discord link."
     },
     "redeem": {
       "description": "Patreon-előfizetés beváltása vagy kezelése. (ha támogatni szeretnél minket)",
